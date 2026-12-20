@@ -2,9 +2,7 @@ module practice_fiber
 
 go 1.25.0
 
-require (
-	github.com/gofiber/fiber/v2 v2.52.12
-)
+require github.com/gofiber/fiber/v2 v2.52.14
 
 require (
 	github.com/andybalholm/brotli v1.1.0 // indirect
